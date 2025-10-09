@@ -27,5 +27,5 @@ export const deleteData = async (endpoint: string) => {
   return response.data;
 };
 
-// Export instance
+
 export default api;
